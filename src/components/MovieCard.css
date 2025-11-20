@@ -1,0 +1,70 @@
+/* container card: arrondis, transition et centrage global */
+.movie-card {
+  width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  margin: 0 auto;           /* centre la carte horizontalement */
+  /* ensure card doesn't stretch weirdly */
+}
+
+/* hover zoom + ombre */
+.movie-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
+}
+
+/* wrapper image: permet de centrer l'image proprement */
+.movie-image-wrap {
+  width: 100%;
+  display: flex;
+  justify-content: center; /* centre horizontalement */
+  align-items: center;
+  overflow: hidden;
+  background-color: #f6f6f6;
+}
+
+/* image: cover et centrée */
+.movie-image {
+  width: 100%;
+  height: 320px;            /* ajuste la hauteur selon ton besoin */
+  object-fit: cover;        /* crop propre */
+  display: block;
+  margin: 0 auto;
+}
+
+/* Card.Body centré verticalement et horizontalement */
+.movie-card-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;      /* centre horizontalement */
+  justify-content: center;  /* centre verticalement si besoin */
+  text-align: center;       /* centre le texte */
+  padding: 1rem;
+  width: 100%;              /* assure la pleine largeur */
+}
+
+/* titre et description: limiter la largeur et couper si trop long */
+.movie-title {
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  width: 100%;
+}
+
+.movie-desc {
+  color: #555;
+  font-size: 0.95rem;
+  margin-bottom: 0.75rem;
+  width: 100%;
+}
+
+/* étoiles : assure qu'elles sont centrées */
+.movie-rating {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-top: 6px;
+}

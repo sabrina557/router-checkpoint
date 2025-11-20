@@ -36,3 +36,20 @@
     transform: rotate(360deg);
   }
 }
+.app-title {
+  font-weight: 800;
+  font-size: 3rem;
+  background: linear-gradient(90deg, #ff4b2b, #ff416c, #8e2de2, #4a00e0);
+  background-size: 300%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientMove 4s ease infinite;
+  text-align: center;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% }
+  50% { background-position: 100% }
+  100% { background-position: 0% }
+}
+
