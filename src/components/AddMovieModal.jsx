@@ -1,7 +1,6 @@
 import React, { useState } from "react";
 import { Modal, Button, Form } from "react-bootstrap";
 
-// Version modale du formulaire d'ajout, utilisée par App.js
 const AddMovieModal = ({ show, handleClose, addMovie }) => {
   const [title, setTitle] = useState("");
   const [description, setDescription] = useState("");
@@ -10,7 +9,6 @@ const AddMovieModal = ({ show, handleClose, addMovie }) => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    // On transmet les nouvelles valeurs au parent avant de fermer la modale.
     addMovie({ title, description, posterURL, note: Number(note) });
 
     setTitle("");
